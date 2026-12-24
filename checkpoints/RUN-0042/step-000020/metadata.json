@@ -1,0 +1,40 @@
+{
+  "run_id": "RUN-0042",
+  "step": 20,
+  "timestamp": 1798134444.5557382,
+  "formatted_time": "2026-12-24 20:47:24",
+  "config": {
+    "run_name": "RUN-0042",
+    "total_steps": 50,
+    "batch_size": 8,
+    "seq_len": 32,
+    "learning_rate": 0.01,
+    "optimizer_type": "adamw",
+    "weight_decay": 0.01,
+    "clip_grad_norm": 1.0,
+    "scheduler_type": "warmup_cosine",
+    "warmup_steps": 15,
+    "min_lr": 1e-06,
+    "checkpoint_every": 20,
+    "eval_every": 10,
+    "seed": 42
+  },
+  "metrics": {
+    "train_loss": 3.0120669970284797,
+    "val_loss": 3.064458688212831,
+    "perplexity": 20.33
+  },
+  "optimizer_state_keys": [
+    "step_count",
+    "lr",
+    "weight_decay",
+    "state"
+  ],
+  "scheduler_state": {
+    "base_lr": 0.01,
+    "last_epoch": 20,
+    "current_lr": 0.009504893855078144
+  },
+  "is_best": false,
+  "file_size_bytes": 295910
+}

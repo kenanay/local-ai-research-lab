@@ -1,0 +1,40 @@
+{
+  "run_id": "TEST-RUN-API",
+  "step": 5,
+  "timestamp": 1792179832.879767,
+  "formatted_time": "2026-10-16 22:43:52",
+  "config": {
+    "run_name": "TEST-RUN-API",
+    "total_steps": 10,
+    "batch_size": 8,
+    "seq_len": 32,
+    "learning_rate": 0.0005,
+    "optimizer_type": "adamw",
+    "weight_decay": 0.01,
+    "clip_grad_norm": 1.0,
+    "scheduler_type": "warmup_cosine",
+    "warmup_steps": 15,
+    "min_lr": 1e-06,
+    "checkpoint_every": 5,
+    "eval_every": 10,
+    "seed": 42
+  },
+  "metrics": {
+    "train_loss": 2.746243883710552,
+    "val_loss": 2.8135538973025516,
+    "perplexity": 15.58
+  },
+  "optimizer_state_keys": [
+    "step_count",
+    "lr",
+    "weight_decay",
+    "state"
+  ],
+  "scheduler_state": {
+    "base_lr": 0.0005,
+    "last_epoch": 5,
+    "current_lr": 0.00016666666666666666
+  },
+  "is_best": false,
+  "file_size_bytes": 295910
+}

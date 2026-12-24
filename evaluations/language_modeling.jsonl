@@ -1,0 +1,5 @@
+{"id": 1, "category": "language_modeling", "prompt": "Transformer mimarisinde dikkat mekanizması", "target": "tüm girdi tokenları arasındaki ilişkileri ağırlıklandırır.", "domain": "ai_systems"}
+{"id": 2, "category": "language_modeling", "prompt": "Causal dil modellerinde gelecekteki tokenlar", "target": "nedensellik maskesi ile gizlenir.", "domain": "ai_systems"}
+{"id": 3, "category": "language_modeling", "prompt": "Öğrenme oranını adım adım azaltmak için", "target": "kosinüs çizelgeleyicisi kullanılır.", "domain": "optimization"}
+{"id": 4, "category": "language_modeling", "prompt": "AdamW optimizasyon algoritması ağırlık azaltımını", "target": "gradyanlardan bağımsız olarak doğrudan uygular.", "domain": "optimization"}
+{"id": 5, "category": "language_modeling", "prompt": "Byte Pair Encoding algoritması en sık tekrar eden", "target": "karakter çiftlerini birleştirerek kelime dağarcığını oluşturur.", "domain": "tokenization"}

@@ -1,0 +1,3 @@
+{"id": 1, "category": "domain_tasks", "prompt": "Python kodundaki hata nedir: W = np.random.randn(64, 128); X = np.random.randn(32, 64); Y = W @ X", "target": "Matris boyut uyumsuzluğudur, X @ W veya W @ X.T olmalıdır.", "domain": "code_debugging"}
+{"id": 2, "category": "domain_tasks", "prompt": "Metal Performance Shaders (MPS) üzerinde PyTorch tensörlerini hızlandırmak için hangi cihaz seçilmelidir?", "target": "torch.device('mps') seçilmelidir.", "domain": "apple_silicon"}
+{"id": 3, "category": "domain_tasks", "prompt": "BPE tokenizer eğitiminde kelime sonu veya kelime başı ayrımı için hangi sembol kullanılır?", "target": "Geri kalan alt kelimeler için Ġ veya ## sembolleri kullanılır.", "domain": "tokenization"}

@@ -1,0 +1,5 @@
+{"id": 1, "category": "qa", "prompt": "Self-attention hesaplamasında hangi üç matris çarpılır?", "target": "Query, Key ve Value matrisleridir.", "domain": "transformers"}
+{"id": 2, "category": "qa", "prompt": "AdamW optimizasyon algoritmasında ağırlık azalımı gradyana mı eklenir?", "target": "Hayır, gradyandan bağımsız doğrudan ağırlığa uygulanır.", "domain": "training"}
+{"id": 3, "category": "qa", "prompt": "Pre-LN mimarisinde Layer Normalization nereye yerleştirilir?", "target": "Dikkat ve FFN bloklarının hemen girişine yerleştirilir.", "domain": "transformers"}
+{"id": 4, "category": "qa", "prompt": "Perplexity ile Cross-Entropy kaybı arasındaki matematiksel ilişki nedir?", "target": "Perplexity kaybın üstel fonksiyonudur: PPL = exp(Loss).", "domain": "evaluation"}
+{"id": 5, "category": "qa", "prompt": "FlashAttention algoritması neden standart attention'a göre daha az bellek kullanır?", "target": "Tiling yöntemi ile SRAM üzerinde parça parça hesaplayarak devasa N x N matrisi HBM belleğe yazmaz.", "domain": "hardware"}
