@@ -752,7 +752,7 @@ export function AppShell({
         <footer className="border-t border-slate-800/80 py-3.5 px-6 text-xs text-slate-500 glass-panel">
           <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
             <span>
-              Local AI Research Lab • Local-First AI Systems Research &amp; Learning Platform • v1.2
+              Local AI Research Lab v1.2 • Mimari &amp; Geliştirme: <strong className="text-slate-300 font-medium">Kenan AY</strong> • Kütahya-TÜRKİYE • 2026
             </span>
             <span className="font-mono text-[11px] text-slate-500">
               Hızlı geçiş için <kbd className="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">⌘K</kbd>

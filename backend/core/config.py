@@ -17,8 +17,14 @@ def _parse_origins(raw: str | None) -> List[str]:
 @dataclass(frozen=True)
 class Settings:
     app_title: str = "Local AI Research Lab API"
-    app_description: str = "Local-First AI Systems Research & Learning Platform"
+    app_description: str = (
+        "Local-First AI Systems Research & Learning Platform — "
+        "Mimari & Geliştirme: Kenan AY (Kütahya-TÜRKİYE, 2026)"
+    )
     app_version: str = "1.2.0"
+    author: str = "Kenan AY"
+    location: str = "Kütahya-TÜRKİYE"
+    year: int = 2026
     environment: str = field(default_factory=lambda: os.getenv("APP_ENV", "local-first"))
     cors_origins: List[str] = field(
         default_factory=lambda: _parse_origins(

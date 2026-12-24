@@ -4,7 +4,9 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Local AI Research Lab | AI Systems Research & Learning Platform',
-  description: 'Local-first, uçtan uca AI sistemleri araştırma ve öğrenme laboratuvarı',
+  description: 'Local-first, uçtan uca AI sistemleri araştırma ve öğrenme laboratuvarı — Mimari & Geliştirme: Kenan AY (Kütahya-TÜRKİYE, 2026)',
+  authors: [{ name: 'Kenan AY' }],
+  creator: 'Kenan AY',
 };
 
 export default function RootLayout({

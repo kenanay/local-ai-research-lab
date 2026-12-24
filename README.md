@@ -2,7 +2,8 @@
 ## Local-First, Uçtan Uca AI Systems Research & Learning Platform
 
 **Sürüm:** 1.2  
-**Durum:** Development / MVP
+**Mimari & Geliştirme:** Kenan AY — Kütahya-TÜRKİYE (2026)  
+**Durum:** Active / Production-Ready Modular Lab
 
 ---
 
@@ -318,9 +319,12 @@ Bu proje açık bir araştırma ve öğrenme platformudur. Katkılarınızı bek
 
 ---
 
-## 📧 İletişim
+## 📧 İletişim & Geliştirici
 
-[İletişim bilgileri eklenecek]
+- **Mimari & Geliştirme:** Kenan AY
+- **Konum:** Kütahya-TÜRKİYE
+- **Yıl:** 2026
+- **GitHub:** https://github.com/kenanay/local-ai-research-lab
 
 ---
 

@@ -18,13 +18,16 @@ logger = logging.getLogger(__name__)
 router = APIRouter(tags=["system"])
 
 @router.get("/")
-def root() -> Dict[str, str]:
+def root() -> Dict[str, Any]:
     """API ana karşılama endpoint'i."""
     return {
         "message": "Local AI Research Lab API",
-        "version": "1.2.0",
+        "version": settings.app_version,
         "status": "active",
         "platform": "AI Systems Research & Learning Platform",
+        "architect_and_developer": settings.author,
+        "location": settings.location,
+        "year": settings.year,
         "docs": "/docs"
     }
 
